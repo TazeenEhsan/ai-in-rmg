@@ -20,19 +20,15 @@ It is based on research into AI use across nine factory departments, using sourc
 
 **Audience:** merchandisers, production supervisors, industrial engineers, QC, planners, commercial, HR and compliance staff, and factory managers. **No technical background needed.**
 
-**Format:** practical and interactive: about 30% explanation and 70% demonstration and hands-on practice. It is prepared in three lengths:
+**Format:** practical and interactive: about 30% explanation and 70% demonstration and hands-on practice.
 
-| Part | 60 min | 90 min | 120 min |
-|---|---|---|---|
-| What AI is (in plain words) and its limits | ✔ | ✔ | ✔ |
-| Bangladesh RMG context: why AI matters now | ✔ short | ✔ | ✔ |
-| AI applications by job role | ✔ | ✔ | ✔ |
-| Live demonstrations | 3 | 4 | 7 |
-| How to write good prompts (5-part method) | ✔ | ✔ | ✔ + exercise |
-| Excel and AI | — | ✔ | ✔ + hands-on |
-| Risks and responsible use | ✔ | ✔ | ✔ + privacy quiz |
-| Hands-on exercises | — | 2 | 4 |
-| Questions and answers | ✔ | ✔ | ✔ |
+**Session length:** the session can be run in one of three lengths, depending on the time available. All three cover the same core topics: what AI is, why it matters for Bangladesh's RMG industry, how each job role can use it, how to write good prompts, and how to use AI safely. Longer versions add more demonstrations and hands-on practice.
+
+| Option | Best for | What it includes |
+|---|---|---|
+| **Short (60 minutes)** | An introduction or awareness session | Core topics + **3 live demonstrations** + Q&A. Exercises given as homework |
+| **Standard (90 minutes)** | A class or department training | Core topics + **4 demonstrations** + **2 hands-on exercises** + Excel and AI |
+| **Full workshop (120 minutes)** | A full practical workshop with laptops | Core topics + **all 7 demonstrations** + **4 hands-on exercises** + Excel practice + a data-privacy quiz |
 
 **Example live demonstrations**
 1. **Merchandiser:** a long buyer email turned into a requirement table, deadlines and a draft reply.
