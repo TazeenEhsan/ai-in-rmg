@@ -1,0 +1,9 @@
+PO No,Buyer,Style,Description,Order Qty (pcs),Ex-Factory Date,Fabric Status,Cutting %,Sewing %,Finishing %,Ship Mode,Status,Comments
+PO-7781,Buyer A (EU),ST-1101,Basic T-shirt,48000,2026-12-20,In-house,100,72,40,Sea,On track,
+PO-7782,Buyer A (EU),ST-1102,Basic T-shirt (print),30000,2026-12-28,In-house,60,20,0,Sea,At risk,Print approval pending from buyer
+PO-8810,Buyer B (US),ST-2204,Polo shirt,36000,2026-12-15,In-house,100,85,55,Sea,On track,
+PO-8811,Buyer B (US),ST-2206,Polo shirt (stripe),18000,2027-01-10,Expected 2026-12-12,0,0,0,Sea,At risk,Yarn-dyed fabric delayed at mill
+PO-9902,Buyer C (UK),ST-3307,Ladies top,24000,2026-12-18,In-house,100,64,30,Sea,At risk,High rework rate on neck binding
+PO-6604,Buyer D (EU),ST-4410,Kids trouser,20000,2026-12-22,In-house,90,45,10,Sea,At risk,Line-07 machine breakdown; zipper stock tight
+PO-5512,Buyer E (CA),ST-5512,Hoodie,15000,2027-01-05,Partial (60%),55,25,0,Sea,Delayed,Fleece balance shipment late; PP sample comments open
+PO-5513,Buyer E (CA),ST-5514,Hoodie (zip),8000,2027-01-20,Not booked,0,0,0,Air (TBC),Not started,Lab dip approval pending

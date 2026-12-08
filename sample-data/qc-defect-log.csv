@@ -1,0 +1,178 @@
+Date,Line,Buyer,Style,Item,Checked Qty (pcs),Defect Type,Defect Category,Operation,Defect Count,Inspector ID
+2026-11-01,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,500,Oil spot,Cleanliness,-,1,QI-07
+2026-11-01,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,500,Open seam,Sewing,Shoulder join,3,QI-12
+2026-11-01,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Measurement out of tolerance,Measurement,-,3,QI-07
+2026-11-01,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Raw edge,Sewing,Sleeve attach,3,QI-15
+2026-11-01,Line-03,Buyer B (US),ST-2204,Polo shirt,400,Dirty mark,Cleanliness,-,10,QI-07
+2026-11-01,Line-03,Buyer B (US),ST-2204,Polo shirt,400,Puckering,Sewing,Neck binding,1,QI-07
+2026-11-01,Line-03,Buyer B (US),ST-2204,Polo shirt,400,Skip stitch,Sewing,Hemming,2,QI-07
+2026-11-01,Line-03,Buyer B (US),ST-2204,Polo shirt,400,Broken stitch,Sewing,Side seam,3,QI-07
+2026-11-01,Line-03,Buyer B (US),ST-2204,Polo shirt,400,Oil spot,Cleanliness,-,1,QI-15
+2026-11-01,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Shade variation,Fabric,-,4,QI-15
+2026-11-01,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Fabric hole,Fabric,-,5,QI-12
+2026-11-01,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Wrong care label,Trims/Labels,Label attach,5,QI-21
+2026-11-01,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Uncut thread,Finishing,Thread trimming,4,QI-07
+2026-11-01,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Broken stitch,Sewing,Side seam,6,QI-15
+2026-11-01,Line-05,Buyer C (UK),ST-3307,Ladies top,600,Puckering,Sewing,Neck binding,20,QI-07
+2026-11-01,Line-05,Buyer C (UK),ST-3307,Ladies top,600,Oil spot,Cleanliness,-,3,QI-15
+2026-11-01,Line-05,Buyer C (UK),ST-3307,Ladies top,600,Raw edge,Sewing,Sleeve attach,3,QI-07
+2026-11-01,Line-05,Buyer C (UK),ST-3307,Ladies top,600,Broken stitch,Sewing,Side seam,3,QI-21
+2026-11-01,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Measurement out of tolerance,Measurement,-,2,QI-07
+2026-11-01,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Raw edge,Sewing,Sleeve attach,6,QI-07
+2026-11-01,Line-07,Buyer D (EU),ST-4410,Kids trouser,400,Skip stitch,Sewing,Hemming,2,QI-15
+2026-11-01,Line-07,Buyer D (EU),ST-4410,Kids trouser,400,Broken stitch,Sewing,Side seam,5,QI-15
+2026-11-01,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Shade variation,Fabric,-,4,QI-12
+2026-11-01,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Open seam,Sewing,Shoulder join,4,QI-12
+2026-11-01,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Raw edge,Sewing,Sleeve attach,2,QI-12
+2026-11-01,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Oil spot,Cleanliness,-,5,QI-07
+2026-11-01,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Fabric hole,Fabric,-,6,QI-21
+2026-11-01,Line-09,Buyer E (CA),ST-5512,Hoodie,500,Uneven hem,Sewing,Bottom hem,3,QI-21
+2026-11-01,Line-09,Buyer E (CA),ST-5512,Hoodie,500,Broken stitch,Sewing,Side seam,4,QI-15
+2026-11-01,Line-09,Buyer E (CA),ST-5512,Hoodie,500,Wrong care label,Trims/Labels,Label attach,3,QI-12
+2026-11-01,Line-10,Buyer E (CA),ST-5512,Hoodie,600,Uncut thread,Finishing,Thread trimming,5,QI-07
+2026-11-01,Line-10,Buyer E (CA),ST-5512,Hoodie,600,Open seam,Sewing,Shoulder join,6,QI-15
+2026-11-02,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,500,Broken stitch,Sewing,Side seam,2,QI-21
+2026-11-02,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,500,Fabric hole,Fabric,-,1,QI-12
+2026-11-02,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,500,Uncut thread,Finishing,Thread trimming,6,QI-12
+2026-11-02,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,500,Wrong care label,Trims/Labels,Label attach,6,QI-21
+2026-11-02,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Wrong care label,Trims/Labels,Label attach,3,QI-12
+2026-11-02,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Uneven hem,Sewing,Bottom hem,3,QI-15
+2026-11-02,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Measurement out of tolerance,Measurement,-,4,QI-21
+2026-11-02,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Puckering,Sewing,Neck binding,5,QI-21
+2026-11-02,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Dirty mark,Cleanliness,-,10,QI-07
+2026-11-02,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Uneven hem,Sewing,Bottom hem,3,QI-21
+2026-11-02,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Open seam,Sewing,Shoulder join,1,QI-12
+2026-11-02,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Fabric hole,Fabric,-,1,QI-15
+2026-11-02,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Oil spot,Cleanliness,-,3,QI-15
+2026-11-02,Line-04,Buyer B (US),ST-2204,Polo shirt,400,Broken stitch,Sewing,Side seam,2,QI-15
+2026-11-02,Line-04,Buyer B (US),ST-2204,Polo shirt,400,Measurement out of tolerance,Measurement,-,5,QI-07
+2026-11-02,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Puckering,Sewing,Neck binding,15,QI-07
+2026-11-02,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Measurement out of tolerance,Measurement,-,2,QI-21
+2026-11-02,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Uncut thread,Finishing,Thread trimming,3,QI-15
+2026-11-02,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Fabric hole,Fabric,-,3,QI-07
+2026-11-02,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Label misplaced,Trims/Labels,Label attach,6,QI-12
+2026-11-02,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Open seam,Sewing,Shoulder join,2,QI-15
+2026-11-02,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Raw edge,Sewing,Sleeve attach,6,QI-07
+2026-11-02,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Open seam,Sewing,Shoulder join,5,QI-21
+2026-11-02,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Oil spot,Cleanliness,-,4,QI-15
+2026-11-02,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Uneven hem,Sewing,Bottom hem,5,QI-12
+2026-11-02,Line-07,Buyer D (EU),ST-4410,Kids trouser,600,Open seam,Sewing,Shoulder join,5,QI-12
+2026-11-02,Line-07,Buyer D (EU),ST-4410,Kids trouser,600,Raw edge,Sewing,Sleeve attach,2,QI-07
+2026-11-02,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Uncut thread,Finishing,Thread trimming,1,QI-15
+2026-11-02,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Raw edge,Sewing,Sleeve attach,3,QI-12
+2026-11-02,Line-09,Buyer E (CA),ST-5512,Hoodie,600,Shade variation,Fabric,-,2,QI-07
+2026-11-02,Line-09,Buyer E (CA),ST-5512,Hoodie,600,Uncut thread,Finishing,Thread trimming,3,QI-21
+2026-11-02,Line-09,Buyer E (CA),ST-5512,Hoodie,600,Uneven hem,Sewing,Bottom hem,1,QI-07
+2026-11-02,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Shade variation,Fabric,-,3,QI-21
+2026-11-02,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Puckering,Sewing,Neck binding,4,QI-07
+2026-11-02,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Fabric hole,Fabric,-,5,QI-12
+2026-11-02,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Skip stitch,Sewing,Hemming,3,QI-21
+2026-11-03,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,600,Skip stitch,Sewing,Hemming,3,QI-15
+2026-11-03,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,600,Uncut thread,Finishing,Thread trimming,6,QI-12
+2026-11-03,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,600,Wrong care label,Trims/Labels,Label attach,2,QI-15
+2026-11-03,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,600,Dirty mark,Cleanliness,-,4,QI-15
+2026-11-03,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,500,Oil spot,Cleanliness,-,2,QI-15
+2026-11-03,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,500,Raw edge,Sewing,Sleeve attach,3,QI-21
+2026-11-03,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,500,Open seam,Sewing,Shoulder join,5,QI-21
+2026-11-03,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,500,Uneven hem,Sewing,Bottom hem,2,QI-12
+2026-11-03,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,500,Dirty mark,Cleanliness,-,4,QI-12
+2026-11-03,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Dirty mark,Cleanliness,-,9,QI-12
+2026-11-03,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Raw edge,Sewing,Sleeve attach,5,QI-15
+2026-11-03,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Skip stitch,Sewing,Hemming,2,QI-15
+2026-11-03,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Uncut thread,Finishing,Thread trimming,2,QI-07
+2026-11-03,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Puckering,Sewing,Neck binding,3,QI-15
+2026-11-03,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Fabric hole,Fabric,-,6,QI-15
+2026-11-03,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Oil spot,Cleanliness,-,6,QI-21
+2026-11-03,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Wrong care label,Trims/Labels,Label attach,3,QI-07
+2026-11-03,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Broken stitch,Sewing,Side seam,6,QI-21
+2026-11-03,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Measurement out of tolerance,Measurement,-,6,QI-12
+2026-11-03,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Puckering,Sewing,Neck binding,16,QI-07
+2026-11-03,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Fabric hole,Fabric,-,3,QI-15
+2026-11-03,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Raw edge,Sewing,Sleeve attach,2,QI-15
+2026-11-03,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Broken stitch,Sewing,Side seam,5,QI-21
+2026-11-03,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Oil spot,Cleanliness,-,4,QI-21
+2026-11-03,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Broken stitch,Sewing,Side seam,2,QI-07
+2026-11-03,Line-06,Buyer C (UK),ST-3307,Ladies top,500,Wrong care label,Trims/Labels,Label attach,6,QI-15
+2026-11-03,Line-07,Buyer D (EU),ST-4410,Kids trouser,500,Wrong care label,Trims/Labels,Label attach,4,QI-15
+2026-11-03,Line-07,Buyer D (EU),ST-4410,Kids trouser,500,Uneven hem,Sewing,Bottom hem,5,QI-15
+2026-11-03,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Measurement out of tolerance,Measurement,-,1,QI-12
+2026-11-03,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Wrong care label,Trims/Labels,Label attach,3,QI-12
+2026-11-03,Line-08,Buyer D (EU),ST-4410,Kids trouser,400,Broken stitch,Sewing,Side seam,4,QI-12
+2026-11-03,Line-09,Buyer E (CA),ST-5512,Hoodie,600,Label misplaced,Trims/Labels,Label attach,5,QI-21
+2026-11-03,Line-09,Buyer E (CA),ST-5512,Hoodie,600,Puckering,Sewing,Neck binding,6,QI-12
+2026-11-03,Line-09,Buyer E (CA),ST-5512,Hoodie,600,Skip stitch,Sewing,Hemming,1,QI-07
+2026-11-03,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Broken stitch,Sewing,Side seam,4,QI-15
+2026-11-03,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Open seam,Sewing,Shoulder join,3,QI-15
+2026-11-03,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Measurement out of tolerance,Measurement,-,3,QI-21
+2026-11-03,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Label misplaced,Trims/Labels,Label attach,3,QI-21
+2026-11-03,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Uneven hem,Sewing,Bottom hem,3,QI-15
+2026-11-04,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Open seam,Sewing,Shoulder join,4,QI-12
+2026-11-04,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Broken stitch,Sewing,Side seam,3,QI-15
+2026-11-04,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Dirty mark,Cleanliness,-,5,QI-21
+2026-11-04,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Raw edge,Sewing,Sleeve attach,3,QI-12
+2026-11-04,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Puckering,Sewing,Neck binding,5,QI-07
+2026-11-04,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,500,Label misplaced,Trims/Labels,Label attach,6,QI-15
+2026-11-04,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,500,Uncut thread,Finishing,Thread trimming,4,QI-07
+2026-11-04,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Dirty mark,Cleanliness,-,8,QI-07
+2026-11-04,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Raw edge,Sewing,Sleeve attach,5,QI-12
+2026-11-04,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Fabric hole,Fabric,-,3,QI-21
+2026-11-04,Line-03,Buyer B (US),ST-2204,Polo shirt,600,Wrong care label,Trims/Labels,Label attach,6,QI-07
+2026-11-04,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Broken stitch,Sewing,Side seam,2,QI-21
+2026-11-04,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Dirty mark,Cleanliness,-,5,QI-12
+2026-11-04,Line-04,Buyer B (US),ST-2204,Polo shirt,600,Uneven hem,Sewing,Bottom hem,5,QI-12
+2026-11-04,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Puckering,Sewing,Neck binding,20,QI-12
+2026-11-04,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Open seam,Sewing,Shoulder join,2,QI-12
+2026-11-04,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Measurement out of tolerance,Measurement,-,6,QI-12
+2026-11-04,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Fabric hole,Fabric,-,2,QI-07
+2026-11-04,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Raw edge,Sewing,Sleeve attach,6,QI-07
+2026-11-04,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Label misplaced,Trims/Labels,Label attach,3,QI-15
+2026-11-04,Line-06,Buyer C (UK),ST-3307,Ladies top,400,Puckering,Sewing,Neck binding,3,QI-12
+2026-11-04,Line-06,Buyer C (UK),ST-3307,Ladies top,400,Measurement out of tolerance,Measurement,-,4,QI-12
+2026-11-04,Line-06,Buyer C (UK),ST-3307,Ladies top,400,Label misplaced,Trims/Labels,Label attach,2,QI-07
+2026-11-04,Line-07,Buyer D (EU),ST-4410,Kids trouser,400,Oil spot,Cleanliness,-,4,QI-07
+2026-11-04,Line-07,Buyer D (EU),ST-4410,Kids trouser,400,Fabric hole,Fabric,-,3,QI-12
+2026-11-04,Line-07,Buyer D (EU),ST-4410,Kids trouser,400,Shade variation,Fabric,-,5,QI-15
+2026-11-04,Line-08,Buyer D (EU),ST-4410,Kids trouser,600,Dirty mark,Cleanliness,-,6,QI-21
+2026-11-04,Line-08,Buyer D (EU),ST-4410,Kids trouser,600,Fabric hole,Fabric,-,2,QI-15
+2026-11-04,Line-09,Buyer E (CA),ST-5512,Hoodie,400,Dirty mark,Cleanliness,-,1,QI-07
+2026-11-04,Line-09,Buyer E (CA),ST-5512,Hoodie,400,Broken stitch,Sewing,Side seam,3,QI-15
+2026-11-04,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Open seam,Sewing,Shoulder join,2,QI-07
+2026-11-04,Line-10,Buyer E (CA),ST-5512,Hoodie,500,Measurement out of tolerance,Measurement,-,4,QI-21
+2026-11-05,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Uneven hem,Sewing,Bottom hem,4,QI-12
+2026-11-05,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Uncut thread,Finishing,Thread trimming,3,QI-12
+2026-11-05,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,400,Fabric hole,Fabric,-,5,QI-21
+2026-11-05,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Dirty mark,Cleanliness,-,6,QI-21
+2026-11-05,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Raw edge,Sewing,Sleeve attach,5,QI-21
+2026-11-05,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Label misplaced,Trims/Labels,Label attach,1,QI-12
+2026-11-05,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Uneven hem,Sewing,Bottom hem,6,QI-12
+2026-11-05,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,600,Puckering,Sewing,Neck binding,1,QI-07
+2026-11-05,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Dirty mark,Cleanliness,-,10,QI-12
+2026-11-05,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Skip stitch,Sewing,Hemming,4,QI-07
+2026-11-05,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Open seam,Sewing,Shoulder join,5,QI-12
+2026-11-05,Line-03,Buyer B (US),ST-2204,Polo shirt,500,Uneven hem,Sewing,Bottom hem,6,QI-15
+2026-11-05,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Oil spot,Cleanliness,-,4,QI-15
+2026-11-05,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Broken stitch,Sewing,Side seam,3,QI-21
+2026-11-05,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Dirty mark,Cleanliness,-,2,QI-07
+2026-11-05,Line-04,Buyer B (US),ST-2204,Polo shirt,500,Measurement out of tolerance,Measurement,-,2,QI-12
+2026-11-05,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Puckering,Sewing,Neck binding,22,QI-15
+2026-11-05,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Oil spot,Cleanliness,-,3,QI-07
+2026-11-05,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Shade variation,Fabric,-,4,QI-21
+2026-11-05,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Fabric hole,Fabric,-,3,QI-07
+2026-11-05,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Wrong care label,Trims/Labels,Label attach,3,QI-15
+2026-11-05,Line-05,Buyer C (UK),ST-3307,Ladies top,500,Broken stitch,Sewing,Side seam,1,QI-07
+2026-11-05,Line-06,Buyer C (UK),ST-3307,Ladies top,600,Skip stitch,Sewing,Hemming,4,QI-07
+2026-11-05,Line-06,Buyer C (UK),ST-3307,Ladies top,600,Measurement out of tolerance,Measurement,-,4,QI-21
+2026-11-05,Line-07,Buyer D (EU),ST-4410,Kids trouser,600,Measurement out of tolerance,Measurement,-,1,QI-07
+2026-11-05,Line-07,Buyer D (EU),ST-4410,Kids trouser,600,Broken stitch,Sewing,Side seam,4,QI-07
+2026-11-05,Line-07,Buyer D (EU),ST-4410,Kids trouser,600,Open seam,Sewing,Shoulder join,2,QI-15
+2026-11-05,Line-07,Buyer D (EU),ST-4410,Kids trouser,600,Raw edge,Sewing,Sleeve attach,1,QI-07
+2026-11-05,Line-07,Buyer D (EU),ST-4410,Kids trouser,600,Label misplaced,Trims/Labels,Label attach,6,QI-07
+2026-11-05,Line-08,Buyer D (EU),ST-4410,Kids trouser,600,Label misplaced,Trims/Labels,Label attach,6,QI-12
+2026-11-05,Line-08,Buyer D (EU),ST-4410,Kids trouser,600,Raw edge,Sewing,Sleeve attach,3,QI-21
+2026-11-05,Line-09,Buyer E (CA),ST-5512,Hoodie,400,Label misplaced,Trims/Labels,Label attach,4,QI-12
+2026-11-05,Line-09,Buyer E (CA),ST-5512,Hoodie,400,Dirty mark,Cleanliness,-,5,QI-15
+2026-11-05,Line-09,Buyer E (CA),ST-5512,Hoodie,400,Uncut thread,Finishing,Thread trimming,4,QI-07
+2026-11-05,Line-09,Buyer E (CA),ST-5512,Hoodie,400,Uneven hem,Sewing,Bottom hem,4,QI-12
+2026-11-05,Line-10,Buyer E (CA),ST-5512,Hoodie,600,Dirty mark,Cleanliness,-,5,QI-21
+2026-11-05,Line-10,Buyer E (CA),ST-5512,Hoodie,600,Uneven hem,Sewing,Bottom hem,5,QI-21
+2026-11-05,Line-10,Buyer E (CA),ST-5512,Hoodie,600,Skip stitch,Sewing,Hemming,4,QI-07

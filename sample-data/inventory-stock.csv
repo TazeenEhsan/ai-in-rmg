@@ -1,0 +1,14 @@
+Item Code,Description,Category,Unit,Opening Stock,Received,Issued,Closing Stock,Required for Open Orders,Reorder Level,On Order (pending PO),Expected Delivery,Supplier,Lead Time (days)
+FAB-001,"Single jersey 160 GSM, Navy",Fabric,kg,4200,1800,3900,2100,3600,2000,2000,2026-11-20,Supplier F1,21
+FAB-002,"Single jersey 160 GSM, White",Fabric,kg,3100,0,2650,450,3200,1500,0,,Supplier F1,21
+FAB-003,"Pique 220 GSM, Black",Fabric,kg,5200,2500,4100,3600,3000,2500,0,,Supplier F2,28
+FAB-004,"Twill 240 GSM, Khaki",Fabric,m,9800,0,6200,3600,7000,3000,4000,2026-11-25,Supplier F3,35
+FAB-005,"Fleece 300 GSM, Grey melange",Fabric,kg,2600,3000,2900,2700,6100,2000,1500,2026-12-10 (delayed from 2026-11-15),Supplier F4,30
+TRM-101,Main label (woven),Trims,pcs,48000,0,31000,17000,22000,15000,10000,2026-11-18,Supplier T1,14
+TRM-102,Care label,Trims,pcs,52000,30000,36000,46000,40000,15000,0,,Supplier T1,14
+TRM-103,Polo button 18L,Trims,pcs,60000,0,52000,8000,30000,20000,25000,2026-11-22,Supplier T2,18
+TRM-104,Zipper 7in metal,Trims,pcs,8000,0,7100,900,9000,3000,9000,"2026-12-09 (delayed; partial 8,000 + 1,000 on 2026-12-15)",Supplier T3,25
+TRM-105,Drawcord 140cm,Trims,pcs,12000,6000,9500,8500,10000,4000,3000,2026-11-19,Supplier T4,15
+TRM-106,Sewing thread 40/2 (5000m),Trims,cone,900,300,820,380,600,400,0,,Supplier T5,10
+PKG-201,Polybag 30x40cm,Packing,pcs,70000,0,45000,25000,38000,20000,20000,2026-11-12,Supplier P1,7
+PKG-202,Export carton 5-ply,Packing,pcs,2500,1000,2900,600,1800,800,1500,2026-11-14,Supplier P2,7

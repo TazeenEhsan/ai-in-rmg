@@ -1,0 +1,21 @@
+Operator ID,Line,Operation,Machine Type,SMV (min),Hours Worked,Pieces Produced,Efficiency %,Skill Grade,Experience (months)
+EMP-1001,Line-01,Shoulder join,Overlock 4T,0.42,8,723,63.3,A,24
+EMP-1002,Line-01,Neck rib tack,Single needle,0.25,8,1409,73.4,B,24
+EMP-1003,Line-01,Neck rib attach,Overlock 4T,0.55,8,513,58.8,B,18
+EMP-1004,Line-01,Neck top stitch,Flatlock,0.48,8,752,75.2,A,3
+EMP-1005,Line-01,Back tape,Single needle,0.6,8,762,95.2,C,18
+EMP-1006,Line-01,Label attach,Single needle,0.35,8,1423,103.8,B,6
+EMP-1007,Line-01,Sleeve hem,Flatlock,0.52,8,415,45.0,B,24
+EMP-1008,Line-01,Sleeve attach,Overlock 4T,0.85,8,385,68.2,B,3
+EMP-1009,Line-01,Side seam,Overlock 4T,0.95,8,342,67.7,A,6
+EMP-1010,Line-01,Side seam tack,Single needle,0.3,8,1445,90.3,A,18
+EMP-1011,Line-01,Bottom hem,Flatlock,0.62,8,638,82.4,A,12
+EMP-1012,Line-01,Thread trimming,Manual,0.45,8,1098,102.9,C,24
+EMP-1013,Line-01,Inline inspection,Manual,0.4,8,1038,86.5,A,6
+EMP-1014,Line-01,Shoulder join,Overlock 4T,0.42,8,1000,87.5,C,3
+EMP-1015,Line-01,Neck rib tack,Single needle,0.25,8,864,45.0,B,36
+EMP-1016,Line-01,Neck rib attach,Overlock 4T,0.55,8,508,58.2,B,3
+EMP-1017,Line-01,Neck top stitch,Flatlock,0.48,8,693,69.3,A,18
+EMP-1018,Line-01,Back tape,Single needle,0.6,8,809,101.1,A,36
+EMP-1019,Line-01,Label attach,Single needle,0.35,8,1253,91.4,B,24
+EMP-1020,Line-01,Sleeve hem,Flatlock,0.52,8,801,86.8,B,18

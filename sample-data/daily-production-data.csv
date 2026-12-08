@@ -1,0 +1,51 @@
+Date,Floor,Line,Buyer,Style,Item,SMV,Operators,Helpers,Working Hours,Target (pcs),Actual Output (pcs),Rejects (pcs),Downtime (min),Efficiency %,Remarks
+2026-11-01,Floor-1,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2154,50,0,58.6,
+2026-11-01,Floor-1,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2083,29,0,56.6,Operators slow on sleeve attach
+2026-11-01,Floor-1,Line-03,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1262,32,0,55.2,
+2026-11-01,Floor-1,Line-04,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1344,40,0,58.7,
+2026-11-01,Floor-1,Line-05,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1482,96,0,58.7,High rework on neck binding
+2026-11-01,Floor-2,Line-06,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1538,39,0,60.9,
+2026-11-01,Floor-2,Line-07,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1063,27,0,53.5,
+2026-11-01,Floor-2,Line-08,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1036,31,0,52.2,
+2026-11-01,Floor-2,Line-09,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,632,19,30,38.5,New style changeover (learning curve)
+2026-11-01,Floor-2,Line-10,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,906,25,0,55.2,
+2026-11-02,Floor-1,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2193,39,0,59.6,
+2026-11-02,Floor-1,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2093,63,0,56.9,Operators slow on sleeve attach
+2026-11-02,Floor-1,Line-03,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1454,34,0,63.5,
+2026-11-02,Floor-1,Line-04,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1097,21,20,47.9,Collar shortage from cutting until 11 am
+2026-11-02,Floor-1,Line-05,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1485,87,0,58.8,High rework on neck binding
+2026-11-02,Floor-2,Line-06,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1572,44,0,62.2,
+2026-11-02,Floor-2,Line-07,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1133,14,0,57.0,
+2026-11-02,Floor-2,Line-08,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1161,23,0,58.5,
+2026-11-02,Floor-2,Line-09,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,740,15,0,45.1,Changeover day 2
+2026-11-02,Floor-2,Line-10,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,889,20,0,54.1,
+2026-11-03,Floor-1,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2153,50,0,58.5,
+2026-11-03,Floor-1,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2045,47,0,55.6,Operators slow on sleeve attach
+2026-11-03,Floor-1,Line-03,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1433,25,0,62.6,
+2026-11-03,Floor-1,Line-04,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1311,43,0,57.3,
+2026-11-03,Floor-1,Line-05,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1463,73,0,57.9,High rework on neck binding
+2026-11-03,Floor-2,Line-06,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1394,20,0,55.2,
+2026-11-03,Floor-2,Line-07,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,714,20,95,35.9,"Overlock machine breakdown, 2 machines down 95 min"
+2026-11-03,Floor-2,Line-08,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1197,17,0,60.3,
+2026-11-03,Floor-2,Line-09,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,895,20,0,54.5,
+2026-11-03,Floor-2,Line-10,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,873,15,0,53.2,
+2026-11-04,Floor-1,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2484,65,0,67.5,
+2026-11-04,Floor-1,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2027,67,0,55.1,Operators slow on sleeve attach
+2026-11-04,Floor-1,Line-03,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1451,35,0,63.4,
+2026-11-04,Floor-1,Line-04,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1345,36,0,58.8,
+2026-11-04,Floor-1,Line-05,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1417,85,0,56.1,High rework on neck binding
+2026-11-04,Floor-2,Line-06,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1463,47,0,57.9,
+2026-11-04,Floor-2,Line-07,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,898,16,40,45.2,Machine repaired late morning; operators re-balanced
+2026-11-04,Floor-2,Line-08,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1069,13,0,53.8,
+2026-11-04,Floor-2,Line-09,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,901,23,0,54.9,
+2026-11-04,Floor-2,Line-10,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,869,20,0,52.9,
+2026-11-05,Floor-1,Line-01,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2313,76,0,62.9,
+2026-11-05,Floor-1,Line-02,Buyer A (EU),ST-1101,Basic T-shirt,6.2,30,8,10,2390,2029,48,0,55.2,Operators slow on sleeve attach
+2026-11-05,Floor-1,Line-03,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1411,43,0,61.7,
+2026-11-05,Floor-1,Line-04,Buyer B (US),ST-2204,Polo shirt,11.8,36,9,10,1372,1345,44,0,58.8,
+2026-11-05,Floor-1,Line-05,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1559,106,0,61.7,High rework on neck binding
+2026-11-05,Floor-2,Line-06,Buyer C (UK),ST-3307,Ladies top,9.5,32,8,10,1515,1121,31,0,44.4,4 operators absent
+2026-11-05,Floor-2,Line-07,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1176,28,0,59.2,
+2026-11-05,Floor-2,Line-08,Buyer D (EU),ST-4410,Kids trouser,14.5,38,10,10,1152,1107,37,0,55.7,
+2026-11-05,Floor-2,Line-09,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,951,29,0,57.9,
+2026-11-05,Floor-2,Line-10,Buyer E (CA),ST-5512,Hoodie,19.0,42,10,10,903,872,11,0,53.1,

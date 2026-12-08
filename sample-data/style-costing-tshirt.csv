@@ -1,0 +1,12 @@
+Cost Item,Unit,Consumption,Unit Price (USD),Wastage %,Cost per Dozen (USD)
+Fabric: single jersey 160 GSM,kg per dozen,2.1,3.4,6,7.568
+Rib: 1x1 for neck,kg per dozen,0.12,4.1,6,0.522
+Sewing thread,cone per dozen,0.15,1.9,3,0.294
+Main label,pcs per dozen,12,0.025,2,0.306
+Care label,pcs per dozen,12,0.012,2,0.147
+Hang tag,pcs per dozen,12,0.03,2,0.367
+Polybag,pcs per dozen,12,0.015,2,0.184
+Carton (share),pcs per dozen,0.25,0.85,0,0.212
+CM (cost of making),per dozen,1,7.2,0,7.2
+Washing / finishing,per dozen,1,0.6,0,0.6
+Testing & inspection,per dozen,1,0.25,0,0.25
